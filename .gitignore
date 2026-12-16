@@ -136,3 +136,10 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local exports / Xcode builds
+/[Ee]xports/
+
+# macOS & VS Code local files
+.DS_Store
+.vscode/
